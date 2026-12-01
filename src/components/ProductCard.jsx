@@ -62,12 +62,12 @@ export default function ProductCard({ product }) {
 
   return (
     <article
-      className="group flex flex-col"
+      className="group flex flex-col bg-[var(--bg-secondary)]   rounded-b-xl text-black"
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
       {/* Tall Editorial Image / Hover-Intent Video Frame */}
-      <div className="relative aspect-[4/5] rounded-[12px] overflow-hidden bg-[var(--bg-secondary)]">
+      <div className="relative aspect-[5/5]  overflow-hidden bg-[var(--bg-secondary)]">
         <Link href={`/product/${slug}`} className="block w-full h-full">
           {thumbMain ? (
             <>
@@ -154,20 +154,20 @@ export default function ProductCard({ product }) {
       </div>
 
       {/* Minimalist Editorial Metadata Below Image */}
-      <div className="pt-3.5 pb-2 flex flex-col flex-1 justify-between gap-1.5 border-b border-[var(--border-light)]/80">
+      <div className="pt-3.5 p-4 cursor-pointer   flex flex-col flex-1 justify-between gap-1.5 border-b border-[var(--border-light)]/80">
         <div className="space-y-1">
           <span className="text-[11px] font-poppins text-[#9E2A30] font-medium block">
             {categoryName}
           </span>
 
-          <h3 className="font-title font-medium text-[clamp(0.94rem,0.98vw,1.08rem)] text-[#171515] line-clamp-1 leading-snug group-hover:text-[#9E2A30] transition-colors">
+          <h3 className="font-title font-medium text-[clamp(0.94rem,0.98vw,1.08rem)]  line-clamp-1 leading-snug group-hover:text-[#9E2A30] transition-colors">
             <Link href={`/product/${slug}`}>{title}</Link>
           </h3>
         </div>
 
         <div className="flex items-baseline justify-between gap-2 pt-0.5">
           <div className="flex items-baseline gap-2">
-            <span className="font-poppins font-semibold text-[clamp(0.95rem,0.98vw,1.1rem)] text-[#171515]">
+            <span className="font-poppins font-semibold text-[clamp(0.95rem,0.98vw,1.1rem)] ">
               ${Number(price).toFixed(2)}
             </span>
             {originalPrice > price && (

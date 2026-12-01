@@ -142,8 +142,23 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/category/rings" className="hover:text-[#E0535C] transition-colors">
+                  Rings
+                </Link>
+              </li>
+              <li>
                 <Link href="/category/hair-accessories" className="hover:text-[#E0535C] transition-colors">
                   Hairpins
+                </Link>
+              </li>
+              <li>
+                <Link href="/category/body-jewelry" className="hover:text-[#E0535C] transition-colors">
+                  Body Jewelry
+                </Link>
+              </li>
+              <li>
+                <Link href="/category/jewelry-sets" className="hover:text-[#E0535C] transition-colors">
+                  Jewelry Sets
                 </Link>
               </li>
               <li>

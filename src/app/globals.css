@@ -27,7 +27,7 @@
   --border-dark: #2d2828;
 
   /* Viewport-Relative Layout & Spacing Tokens */
-  --page-gutter: clamp(16px, 2.6vw, 56px);
+  --page-gutter: clamp(10px, 2.6vw, 56px);
   --section-gap: clamp(56px, 5.5vw, 120px);
   --block-gap: clamp(24px, 2.4vw, 52px);
   --grid-gap: clamp(16px, 1.4vw, 32px);

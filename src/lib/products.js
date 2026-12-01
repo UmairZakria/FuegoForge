@@ -1,11 +1,25 @@
 import rawProducts from "../../data/products.json";
 import siteConfig from "@/lib/site-config";
 
-const products = rawProducts.map((product) => ({
-  ...product,
-  rating: Number((4.6 + Math.random() * 0.4).toFixed(1)),
-  reviewsCount: Math.floor(Math.random() * (135 - 18 + 1)) + 18,
-}));
+const products = rawProducts.map((product) => {
+  const hasRealReviews = Array.isArray(product.reviews) && product.reviews.length > 0;
+  if (hasRealReviews) {
+    const computedAvg =
+      product.reviews.reduce((sum, r) => sum + (Number(r.rating) || 5), 0) /
+      product.reviews.length;
+    return {
+      ...product,
+      rating: Number((product.rating || computedAvg).toFixed(1)),
+      reviewsCount: Number(product.reviewsCount) || product.reviews.length,
+    };
+  }
+
+  return {
+    ...product,
+    rating: Number((4.6 + Math.random() * 0.4).toFixed(1)),
+    reviewsCount: Math.floor(Math.random() * (135 - 18 + 1)) + 18,
+  };
+});
 
 export function getAllProducts() {
   return products;

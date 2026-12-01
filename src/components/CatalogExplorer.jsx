@@ -21,7 +21,7 @@ function CategoryShelf({ group }) {
       {/* Category Shelf Header */}
       <div className="flex items-center justify-between gap-3 md:border-b md:border-[var(--border-light)] md:pb-3">
         <div className="flex items-baseline gap-2.5 min-w-0">
-          <h3 className="font-editorial text-2xl md:text-[clamp(1.65rem,2.2vw,2.35rem)] font-normal uppercase tracking-[-0.01em] text-[#171515] truncate">
+          <h3 className="font-raleway text-2xl md:text-[clamp(1.65rem,2.2vw,2.35rem)] font-normal uppercase tracking-[-0.01em] text-[#171515] truncate">
             {group.name}
           </h3>
           <span className="text-[11px] md:text-xs font-poppins text-[var(--text-muted)] shrink-0">
@@ -53,7 +53,7 @@ function CategoryShelf({ group }) {
 
           <Link
             href={`/category/${group.slug}`}
-            className="inline-flex items-center gap-0.5 text-xs font-poppins font-medium text-[#9E2A30] hover:text-[#171515] transition-colors shrink-0"
+            className="inline-flex items-center gap-0.5 text-xs md:text-sm font-poppins font-medium text-[#9E2A30] hover:text-[#171515] transition-colors shrink-0"
           >
             <span>See all</span>
             <ChevronRight className="w-3.5 h-3.5" />
@@ -151,11 +151,8 @@ function CatalogExplorerInner({ products, categories, initialQuery }) {
       <div className="space-y-5 border-b border-[var(--border-light)] pb-6">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
           <div className="space-y-1">
-            <span className="text-xs font-poppins text-[#9E2A30] font-medium block">
-              Complete Collection
-            </span>
-            <h2 className="font-editorial type-h1 text-[var(--text-primary)] font-light uppercase leading-[0.98]">
-              The Artisan Archive
+            <h2 className="font-cinzel-decorative  type-h1 text-[var(--text-primary)] font-light  leading-[0.98]">
+              The Archive
             </h2>
           </div>
 

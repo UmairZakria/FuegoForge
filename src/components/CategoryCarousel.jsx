@@ -25,7 +25,7 @@ export default function CategoryCarousel({ categories = [] }) {
     >
       {/* Top Header Split */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-        <h2 className="font-editorial type-h1 font-light uppercase text-[var(--text-primary)] tracking-[-0.01em] leading-[0.98]">
+        <h2 className="lg:font-cinzel-decorative md:text-5xl font-extralight  text-[var(--text-primary)]  ">
           {catSec.headingLine1 || "The New Season"} <br />
           {catSec.headingLine2 || "Collection"}
         </h2>
@@ -83,12 +83,12 @@ export default function CategoryCarousel({ categories = [] }) {
             )}
 
             {/* Pure Cinematic Black Bottom Fade */}
-            <div className="absolute inset-0 border bg-linear-to-tl from-black/90  to-black/10 transition-opacity duration-500 group-hover:opacity-95 pointer-events-none" />
+            <div className="absolute inset-0  bg-black/5 backdrop-grayscale-25 contrast-125 brightness-75 transition-all ease-in-out duration-300 group-hover:opacity-95 pointer-events-none" />
 
             {/* Minimalist Bottom Typography */}
-            <div className="relative z-10 h-full p-6 sm:p-7 flex flex-col justify-end pointer-events-none">
-              <div className="flex items-end justify-between gap-4">
-                <div className="space-y-1">
+            <div className="relative z-10  h-full p-6 sm:p-7 flex flex-col justify-end pointer-events-none">
+              <div className="flex   items-end justify-between gap-4">
+                <div className="space-y-1 ">
                   
                   <h3 className="font-raleway text-[clamp(1.2rem,1.5vw,2.6rem)] font-light  leading-[0.95]  text-white">
                     {cat.name}

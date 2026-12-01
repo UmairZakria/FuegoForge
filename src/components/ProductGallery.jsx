@@ -103,7 +103,7 @@ export default function ProductGallery({ images = [], videoUrl = "", title = "" 
       )}
 
       {/* Main Large Viewport: Swipeable Carousel on Mobile (< md), 3D Depth / Video on Desktop (md+) */}
-      <div className="relative flex-1 w-full aspect-square overflow-hidden bg-[var(--bg-secondary)] border border-[var(--border-light)]">
+      <div className="relative flex-1 w-full aspect-square max-h-[580px] rounded-[10px] overflow-hidden bg-[var(--bg-secondary)] border border-[var(--border-light)]">
         {/* Mobile Native Horizontal Swipe Track */}
         <div
           ref={mobileTrackRef}
@@ -183,11 +183,6 @@ export default function ProductGallery({ images = [], videoUrl = "", title = "" 
             />
           )}
         </div>
-
-        <span className="absolute bottom-3 left-3 bg-[var(--bg-dark)]/80 text-[var(--bg-primary)] text-[10px] font-sans tracking-luxury uppercase px-2.5 py-1 backdrop-blur-xs pointer-events-none">
-          {activeItem.type === "video" ? "Video • " : ""}
-          {selectedIdx + 1} / {mediaItems.length}
-        </span>
       </div>
     </div>
   );
